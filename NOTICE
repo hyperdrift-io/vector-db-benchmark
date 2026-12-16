@@ -1,0 +1,46 @@
+# Notice
+
+The ISC licence in [LICENSE](LICENSE) covers this repository's code, questions, labels and results only. It does not cover any text taken from the sources below.
+
+## Shipped: Uniswap documentation
+
+`data/corpus.uniswap.jsonl` holds 17 chunks of [docs.uniswap.org](https://docs.uniswap.org) text, from the [Uniswap docs repository](https://github.com/Uniswap/docs), which is MIT licensed:
+
+    MIT License
+
+    Copyright (c) 2026 Uniswap Labs
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+## Fetched, not shipped
+
+Everything else in the corpus is fetched from its public source by `python -m vecbench.fetch`, and `data/manifest.jsonl` records the source URL and SHA-256 of each chunk. `data/corpus.jsonl`, the fetched result, is git-ignored. It stays under its owners' terms: use it locally and don't republish it.
+
+| Source | Chunks | Terms |
+|---|---|---|
+| Aave documentation, aave.com | 60 | [Terms of Service](https://aave.com/terms-of-service), sections 7.3 and 11.2: reasonable extracts only |
+| Compound v3 documentation, docs.compound.finance | 19 | GPL-3.0, [compound-finance.github.io](https://github.com/compound-finance/compound-finance.github.io) |
+| Curve documentation, docs.curve.finance | 14 | No licence stated: all rights reserved, [docs.curve.finance](https://docs.curve.finance) |
+| Snapshot proposals, hub.snapshot.org | 44 | No licence granted over proposal text, [snapshot.box](https://snapshot.box) |
+| DefiLlama yields, pool snapshots | 45 | [Terms](https://defillama.com/terms), section 8: no republishing in any form without permission |
+| DefiLlama hacks feed | 166 | [Terms](https://defillama.com/terms), section 8, as above |
+
+Documentation pages are read through [Jina Reader](https://jina.ai/reader) without a key. DefiLlama and Snapshot are read through their public APIs at low volume.
+
+Terms were read on 16 December 2026 and may have changed. Check them before reusing any of this text.

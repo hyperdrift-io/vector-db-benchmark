@@ -1,0 +1,8632 @@
+{
+ "built_at": 1796082916,
+ "chunks": 365,
+ "queries": 41,
+ "stores": {
+  "pgvector-2048": {
+   "open_s": 0.05,
+   "load_s": 0.19,
+   "count": 365
+  },
+  "pgvector": {
+   "open_s": 0.03,
+   "load_s": 1.07,
+   "count": 365
+  },
+  "pinecone": {
+   "open_s": 3.63,
+   "load_s": 9.58,
+   "count": 365
+  },
+  "weaviate": {
+   "open_s": 3.37,
+   "load_s": 1.1,
+   "count": 365
+  },
+  "chroma": {
+   "open_s": 0.18,
+   "load_s": 0.14,
+   "count": 365
+  }
+ },
+ "configs": [
+  {
+   "name": "Hydra today: pgvector 2048-d exact, dense only",
+   "store": "pgvector-2048",
+   "mode": "dense",
+   "filters": false,
+   "hit@1": 0.732,
+   "recall@5": 0.874,
+   "mrr": 0.811,
+   "ndcg@10": 0.822,
+   "stale_first": 0.146,
+   "p50_ms": 2.9,
+   "p95_ms": 3.0,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.95,
+     "hit@1": 0.9
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 0.889,
+     "hit@1": 0.833
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 0.417,
+     "hit@1": 0.25
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.833,
+     "hit@1": 0.833
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 0.673,
+     "hit@1": 0.5
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-10-31"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 1.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.16666666666666666,
+     "ndcg@10": 0.07839826897867533,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:flamincome:2026-09-16",
+      "hack:defichain:2026-11-03"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xaa683250ff2e2835",
+      "gov:0x28780882407a7a45",
+      "gov:0x7ed3e17373060128"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-23",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 1.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-23",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-09-01",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-09-01",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-23",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-09-01",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-10-31",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-29",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-23"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.3333333333333333,
+     "mrr": 0.2,
+     "ndcg@10": 0.3228087653971817,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-10-31",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-10-31"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1",
+      "docs:37357b0a11:2"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:3"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:5"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "gov:0x7ed3e17373060128",
+      "gov:0xbc1c59336255d276"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xcd8d33f6531ed3ba",
+      "docs:3bf4540dbb:5",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:4"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 0.0,
+     "recall@5": 0.5,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.3065735963827292,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "hack:liquid-network:2026-09-06",
+      "docs:a18f27d5b6:2"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:c9ee4bed1c:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0xe3b16e8a0054aabb",
+      "gov:0x12d0143db33efe07"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x025fab1017e6da14"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:biswap-v3:2026-11-24",
+      "docs:b5e4323515:0"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xf17a31524dcdba99"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xe1ac3254ff43d5d7"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0x4ec0c13baf55472e",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x1ed8593c0e7e4d63",
+      "gov:0x2173465f13e54b6a"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "docs:50249f55c8:1",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-29",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-10-31"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "docs:c4c39c8a2a:12"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:virtue:2026-08-28",
+      "hack:weft-v2:2026-08-30"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:tectonic:2026-08-30",
+      "hack:fence-finance:2026-10-27",
+      "hack:rnt-lend:2026-11-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "pgvector: 1024-d halfvec HNSW, dense only",
+   "store": "pgvector",
+   "mode": "dense",
+   "filters": false,
+   "hit@1": 0.683,
+   "recall@5": 0.898,
+   "mrr": 0.785,
+   "ndcg@10": 0.804,
+   "stale_first": 0.146,
+   "p50_ms": 0.9,
+   "p95_ms": 1.0,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.95,
+     "hit@1": 0.9
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 0.889,
+     "hit@1": 0.833
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 0.375,
+     "hit@1": 0.25
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.694,
+     "hit@1": 0.5
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 0.67,
+     "hit@1": 0.5
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-10-31"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.16666666666666666,
+     "ndcg@10": 0.07839826897867533,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:flamincome:2026-09-16",
+      "hack:defichain:2026-11-03"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xaa683250ff2e2835",
+      "gov:0x28780882407a7a45",
+      "gov:0x7ed3e17373060128"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-23",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-10-31",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 1.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-23",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-09-01",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-09-01",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-23",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-09-01",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-23",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-10-31",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.23463936301137822,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-10-31",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8065735963827293,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:3"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:5"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "gov:0x7ed3e17373060128",
+      "gov:0xbc1c59336255d276"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xcd8d33f6531ed3ba",
+      "docs:3bf4540dbb:5",
+      "gov:0xf17a31524dcdba99"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:4"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 0.0,
+     "recall@5": 0.5,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.3065735963827292,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "hack:liquid-network:2026-09-06",
+      "docs:a18f27d5b6:2"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:c9ee4bed1c:3",
+      "docs:e0d5e3ec6d:2"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "docs:7752db042b:0",
+      "gov:0x12d0143db33efe07"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0x7ed3e17373060128"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "docs:37357b0a11:0",
+      "gov:0x65503933c85b5c81"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xaa683250ff2e2835",
+      "gov:0x4ec0c13baf55472e"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "docs:83a8d934c2:0",
+      "gov:0x1ed8593c0e7e4d63"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "docs:50249f55c8:4",
+      "docs:50249f55c8:2"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "hack:moonwell-lending:2026-08-27"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "docs:7752db042b:4"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 0.0,
+     "top": [
+      "hack:virtue:2026-08-28",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:flamincome:2026-09-16"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:rnt-lend:2026-11-18",
+      "hack:tectonic:2026-08-30",
+      "hack:maya-protocol:2026-08-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "pgvector: dense + filters",
+   "store": "pgvector",
+   "mode": "dense",
+   "filters": true,
+   "hit@1": 0.902,
+   "recall@5": 0.945,
+   "mrr": 0.947,
+   "ndcg@10": 0.948,
+   "stale_first": 0.0,
+   "p50_ms": 0.7,
+   "p95_ms": 1.2,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 0.917,
+     "hit@1": 0.833
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.722,
+     "hit@1": 0.5
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:k3-capital:2026-11-18",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8854598815714874,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8175295903539445,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:3"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:5"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:7752db042b:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:bebcbe1896:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:4"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 0.0,
+     "recall@5": 0.5,
+     "mrr": 0.5,
+     "ndcg@10": 0.5640920940185894,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xc477e52b43154d7c",
+      "gov:0xf17a31524dcdba99"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:set-protocol:2026-10-06"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 0.0,
+     "top": [
+      "hack:virtue:2026-08-28",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:flamincome:2026-09-16"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:rnt-lend:2026-11-18",
+      "hack:tectonic:2026-08-30",
+      "hack:maya-protocol:2026-08-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "pgvector: hybrid + filters",
+   "store": "pgvector",
+   "mode": "hybrid",
+   "filters": true,
+   "hit@1": 0.829,
+   "recall@5": 0.969,
+   "mrr": 0.915,
+   "ndcg@10": 0.936,
+   "stale_first": 0.0,
+   "p50_ms": 0.9,
+   "p95_ms": 1.7,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.85,
+     "hit@1": 0.7
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.833,
+     "hit@1": 0.667
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 0.9,
+     "hit@1": 0.8
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:k3-capital:2026-11-18",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.7328286204777911,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6509209298071326,
+     "stale_first": 0.0,
+     "top": [
+      "docs:30d257b4fb:1",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:0"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8175295903539445,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:4"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:1",
+      "docs:3bf4540dbb:4"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:3bf4540dbb:3",
+      "docs:3bf4540dbb:5"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:bebcbe1896:0",
+      "docs:3bf4540dbb:4"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6509209298071326,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:0"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:3",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:83a8d934c2:5",
+      "docs:a18f27d5b6:1"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0xd80bf15385e4f525",
+      "gov:0xcd8d33f6531ed3ba"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0x12d0143db33efe07"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0x83f578d707966014",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:arrakis-v1:2026-08-23",
+      "hack:float-protocol:2026-08-31",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:coffer:2026-10-18"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:virtue:2026-08-28",
+      "hack:arrakis-v1:2026-08-23"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:kava-lend:2026-11-14",
+      "hack:tectonic:2026-08-30",
+      "hack:loopscale-lending:2026-11-05"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pinecone: dense + filters",
+   "store": "pinecone",
+   "mode": "dense",
+   "filters": true,
+   "hit@1": 0.902,
+   "recall@5": 0.945,
+   "mrr": 0.947,
+   "ndcg@10": 0.948,
+   "stale_first": 0.0,
+   "p50_ms": 110.3,
+   "p95_ms": 197.0,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 0.917,
+     "hit@1": 0.833
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.722,
+     "hit@1": 0.5
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:k3-capital:2026-11-18",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8854598815714874,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8175295903539445,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:3"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:5"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:7752db042b:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:bebcbe1896:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:4"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 0.0,
+     "recall@5": 0.5,
+     "mrr": 0.5,
+     "ndcg@10": 0.5640920940185894,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xc477e52b43154d7c",
+      "gov:0xf17a31524dcdba99"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:set-protocol:2026-10-06"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 0.0,
+     "top": [
+      "hack:virtue:2026-08-28",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:flamincome:2026-09-16"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:rnt-lend:2026-11-18",
+      "hack:tectonic:2026-08-30",
+      "hack:maya-protocol:2026-08-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pinecone: hybrid + filters",
+   "store": "pinecone",
+   "mode": "hybrid",
+   "filters": true,
+   "hit@1": 1.0,
+   "recall@5": 0.969,
+   "mrr": 1.0,
+   "ndcg@10": 0.991,
+   "stale_first": 0.0,
+   "p50_ms": 366.6,
+   "p95_ms": 538.8,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:krystal:2026-11-21",
+      "hack:peapods-finance:2026-11-18"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9674679834891693,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:1",
+      "docs:30d257b4fb:2"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:4"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:6"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:7752db042b:2",
+      "docs:3bf4540dbb:3"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:bebcbe1896:2",
+      "docs:3bf4540dbb:2"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:83a8d934c2:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:1"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:50249f55c8:2"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:83a8d934c2:5",
+      "docs:a18f27d5b6:1"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0xe3b16e8a0054aabb",
+      "gov:0x12d0143db33efe07"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0xd80bf15385e4f525",
+      "gov:0xcd8d33f6531ed3ba"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xc477e52b43154d7c",
+      "gov:0x83f578d707966014"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:moonwell-lending:2026-08-27",
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:set-protocol:2026-10-06"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:papertrade:2026-10-10"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:tectonic:2026-08-30",
+      "hack:loopscale-lending:2026-11-05",
+      "hack:kava-lend:2026-11-14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Weaviate: dense + filters",
+   "store": "weaviate",
+   "mode": "dense",
+   "filters": true,
+   "hit@1": 0.902,
+   "recall@5": 0.945,
+   "mrr": 0.947,
+   "ndcg@10": 0.948,
+   "stale_first": 0.0,
+   "p50_ms": 0.6,
+   "p95_ms": 1.1,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 0.917,
+     "hit@1": 0.833
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.722,
+     "hit@1": 0.5
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:k3-capital:2026-11-18",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8854598815714874,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8175295903539445,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:3"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:5"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:7752db042b:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:bebcbe1896:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:4"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 0.0,
+     "recall@5": 0.5,
+     "mrr": 0.5,
+     "ndcg@10": 0.5640920940185894,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xc477e52b43154d7c",
+      "gov:0xf17a31524dcdba99"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:set-protocol:2026-10-06"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 0.0,
+     "top": [
+      "hack:virtue:2026-08-28",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:flamincome:2026-09-16"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:rnt-lend:2026-11-18",
+      "hack:tectonic:2026-08-30",
+      "hack:maya-protocol:2026-08-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Weaviate: hybrid + filters",
+   "store": "weaviate",
+   "mode": "hybrid",
+   "filters": true,
+   "hit@1": 0.976,
+   "recall@5": 0.957,
+   "mrr": 0.988,
+   "ndcg@10": 0.974,
+   "stale_first": 0.0,
+   "p50_ms": 0.5,
+   "p95_ms": 0.8,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.95,
+     "hit@1": 0.9
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:b18-timebank:2026-11-17",
+      "hack:svt:2026-11-26"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8854598815714874,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:4"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:1",
+      "docs:7752db042b:7"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:3bf4540dbb:3",
+      "docs:7752db042b:2"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:3bf4540dbb:1",
+      "docs:bebcbe1896:2"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:83a8d934c2:0",
+      "docs:a18f27d5b6:1"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:5"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.7903864795495061,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe7ce2a6c2c3f8ea3"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x65503933c85b5c81",
+      "gov:0x28780882407a7a45",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xc477e52b43154d7c",
+      "gov:0xf17a31524dcdba99"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:moonwell-lending:2026-08-27",
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:set-protocol:2026-10-06"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:papertrade:2026-10-10"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:tectonic:2026-08-30",
+      "hack:loopscale-lending:2026-11-05",
+      "hack:rnt-lend:2026-11-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chroma: dense + filters",
+   "store": "chroma",
+   "mode": "dense",
+   "filters": true,
+   "hit@1": 0.902,
+   "recall@5": 0.945,
+   "mrr": 0.947,
+   "ndcg@10": 0.948,
+   "stale_first": 0.0,
+   "p50_ms": 0.8,
+   "p95_ms": 1.0,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 0.917,
+     "hit@1": 0.833
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.722,
+     "hit@1": 0.5
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:k3-capital:2026-11-18",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8854598815714874,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8175295903539445,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:3"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:5"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:7752db042b:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:bebcbe1896:2",
+      "docs:bebcbe1896:17"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:4"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 0.0,
+     "recall@5": 0.5,
+     "mrr": 0.5,
+     "ndcg@10": 0.5640920940185894,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xc477e52b43154d7c",
+      "gov:0xf17a31524dcdba99"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:set-protocol:2026-10-06"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 0.0,
+     "top": [
+      "hack:virtue:2026-08-28",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:flamincome:2026-09-16"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:rnt-lend:2026-11-18",
+      "hack:tectonic:2026-08-30",
+      "hack:maya-protocol:2026-08-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chroma: hybrid (BM25 in-process) + filters",
+   "store": "chroma",
+   "mode": "hybrid",
+   "filters": true,
+   "hit@1": 1.0,
+   "recall@5": 0.981,
+   "mrr": 1.0,
+   "ndcg@10": 0.987,
+   "stale_first": 0.0,
+   "p50_ms": 0.9,
+   "p95_ms": 1.6,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 0.23809523809523808,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:hegic:2026-11-17",
+      "hack:krystal:2026-11-21",
+      "hack:b18-timebank:2026-11-17"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x2173465f13e54b6a",
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8529278650606567,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:1",
+      "docs:30d257b4fb:2"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:30d257b4fb:2"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:1"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:7752db042b:2",
+      "docs:3bf4540dbb:3"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "docs:bebcbe1896:2",
+      "docs:bebcbe1896:0"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:83a8d934c2:0",
+      "docs:83a8d934c2:5"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:5"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:3",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:83a8d934c2:5",
+      "docs:a18f27d5b6:1"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:e0d5e3ec6d:2",
+      "docs:e0d5e3ec6d:3"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0x2d6af8b127e816dd"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "gov:0x025fab1017e6da14",
+      "gov:0x1d5029f1b99b6284"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0x12d0143db33efe07"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xc477e52b43154d7c",
+      "gov:0xd80bf15385e4f525"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x2173465f13e54b6a",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:moonwell-lending:2026-08-27",
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:virtue:2026-08-28"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:tectonic:2026-08-30",
+      "hack:loopscale-lending:2026-11-05",
+      "hack:termfinance-vaults:2026-08-23"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "pgvector: hybrid, no filters",
+   "store": "pgvector",
+   "mode": "hybrid",
+   "filters": false,
+   "hit@1": 0.463,
+   "recall@5": 0.707,
+   "mrr": 0.581,
+   "ndcg@10": 0.614,
+   "stale_first": 0.049,
+   "p50_ms": 2.4,
+   "p95_ms": 3.4,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.85,
+     "hit@1": 0.7
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 0.867,
+     "hit@1": 0.8
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 0.042,
+     "hit@1": 0.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.456,
+     "hit@1": 0.167
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 0.21,
+     "hit@1": 0.1
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:0"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "gov:0xbc1c59336255d276",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.16666666666666666,
+     "ndcg@10": 0.07839826897867533,
+     "stale_first": 0.0,
+     "top": [
+      "hack:bodega-market:2026-08-14",
+      "hack:virtue:2026-08-28",
+      "hack:papertrade:2026-10-10"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xae83dfb1acf44ef5"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.25,
+     "ndcg@10": 0.43067655807339306,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:0",
+      "docs:37357b0a11:2"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:bebcbe1896:3",
+      "docs:bebcbe1896:5",
+      "docs:bebcbe1896:0"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.125,
+     "ndcg@10": 0.31546487678572877,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-23",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-10-31",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.125,
+     "ndcg@10": 0.31546487678572877,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:0",
+      "docs:50249f55c8:3",
+      "docs:aff2f7303b:1"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:0",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:2",
+      "gov:0xbc1c59336255d276",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:bebcbe1896:3",
+      "docs:bebcbe1896:5",
+      "gov:0x025fab1017e6da14"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe3b16e8a0054aabb",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe7ce2a6c2c3f8ea3"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "docs:37357b0a11:1",
+      "gov:0xd010fad9c1abd897"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.1,
+     "ndcg@10": 0.13565197343244778,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-10-31"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1",
+      "docs:30d257b4fb:0"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.6131471927654584,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:4"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:1",
+      "docs:3bf4540dbb:4"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:a18f27d5b6:1",
+      "gov:0xbc1c59336255d276"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xcd8d33f6531ed3ba",
+      "docs:3bf4540dbb:5",
+      "gov:0xaa683250ff2e2835"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 0.5,
+     "mrr": 0.5,
+     "ndcg@10": 0.6052602440527057,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:1",
+      "docs:eef02f689e:0"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:3",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:1",
+      "hack:liquid-network:2026-09-06"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:c9ee4bed1c:3",
+      "docs:e0d5e3ec6d:2"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "docs:e0d5e3ec6d:2",
+      "gov:0x025fab1017e6da14"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5706417189553201,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:0",
+      "docs:37357b0a11:2",
+      "gov:0x28780882407a7a45"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "docs:3bf4540dbb:4",
+      "gov:0x28780882407a7a45"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xaa683250ff2e2835",
+      "gov:0x0845fbf2d49ec5ad"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "gov:0x1ed8593c0e7e4d63",
+      "docs:83a8d934c2:0"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 0.0,
+     "top": [
+      "docs:50249f55c8:3",
+      "docs:50249f55c8:1",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9060254355346823,
+     "stale_first": 0.0,
+     "top": [
+      "hack:arrakis-v1:2026-08-23",
+      "gov:0xd010fad9c1abd897",
+      "hack:float-protocol:2026-08-31"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "docs:3bf4540dbb:5",
+      "gov:0xe7ce2a6c2c3f8ea3"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "docs:50249f55c8:1",
+      "hack:flamincome:2026-09-16",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 0.0,
+     "top": [
+      "hack:kava-lend:2026-11-14",
+      "hack:loopscale-lending:2026-11-05",
+      "hack:tectonic:2026-08-30"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pinecone: hybrid, no filters",
+   "store": "pinecone",
+   "mode": "hybrid",
+   "filters": false,
+   "hit@1": 0.683,
+   "recall@5": 0.931,
+   "mrr": 0.789,
+   "ndcg@10": 0.811,
+   "stale_first": 0.22,
+   "p50_ms": 371.4,
+   "p95_ms": 466.1,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.95,
+     "hit@1": 0.9
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 0.198,
+     "hit@1": 0.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.917,
+     "hit@1": 0.833
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 0.557,
+     "hit@1": 0.3
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-10-31",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-29",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.125,
+     "ndcg@10": 0.06943122193677727,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:float-protocol:2026-08-31",
+      "hack:virtue:2026-08-28"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0x65503933c85b5c81",
+      "gov:0xe1ac3254ff43d5d7"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-09-01",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-23",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-10-31",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-23",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-29",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 1.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-09-01",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-23"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 1.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-09-01",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-23",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-09-01",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-10-31",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-23"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-10-31",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 0.6666666666666666,
+     "mrr": 1.0,
+     "ndcg@10": 0.8072467605676945,
+     "stale_first": 0.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-29"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:1",
+      "docs:30d257b4fb:2"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8175295903539445,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:4"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:6"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "gov:0xbc1c59336255d276",
+      "docs:7752db042b:2"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xcd8d33f6531ed3ba",
+      "docs:3bf4540dbb:5",
+      "gov:0x0845fbf2d49ec5ad"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:1",
+      "docs:a18f27d5b6:2",
+      "docs:83a8d934c2:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:1"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:50249f55c8:2"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:1",
+      "hack:liquid-network:2026-09-06"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:c9ee4bed1c:3",
+      "docs:e0d5e3ec6d:2"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0xe3b16e8a0054aabb",
+      "gov:0x12d0143db33efe07"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xd80bf15385e4f525"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c",
+      "gov:0x0845fbf2d49ec5ad",
+      "gov:0x7ed3e17373060128"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0xe1ac3254ff43d5d7",
+      "gov:0x65503933c85b5c81"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "docs:3bf4540dbb:4"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xaa683250ff2e2835",
+      "gov:0x0845fbf2d49ec5ad"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "docs:83a8d934c2:0",
+      "gov:0x1ed8593c0e7e4d63"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "docs:50249f55c8:2",
+      "docs:50249f55c8:4"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "docs:bebcbe1896:16",
+      "docs:c4c39c8a2a:12"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:virtue:2026-08-28"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:tectonic:2026-08-30",
+      "hack:loopscale-lending:2026-11-05",
+      "hack:kava-lend:2026-11-14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Weaviate: hybrid, no filters",
+   "store": "weaviate",
+   "mode": "hybrid",
+   "filters": false,
+   "hit@1": 0.683,
+   "recall@5": 0.902,
+   "mrr": 0.753,
+   "ndcg@10": 0.78,
+   "stale_first": 0.22,
+   "p50_ms": 0.9,
+   "p95_ms": 1.8,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.95,
+     "hit@1": 0.9
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 0.85,
+     "hit@1": 0.8
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 0.142,
+     "hit@1": 0.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 0.456,
+     "hit@1": 0.3
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-10-31",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-29"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-10-31"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.16666666666666666,
+     "ndcg@10": 0.07839826897867533,
+     "stale_first": 0.0,
+     "top": [
+      "hack:garudadefi:2026-10-20",
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:flamincome:2026-09-16"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:termfinance-vaults:2026-08-23",
+      "gov:0x28780882407a7a45",
+      "gov:0xe1ac3254ff43d5d7"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-29",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-23",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-10-31",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.25,
+     "ndcg@10": 0.43067655807339306,
+     "stale_first": 1.0,
+     "top": [
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-23",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-10-31",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-09-01",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-09-01",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-10-31",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.25,
+     "ndcg@10": 0.43067655807339306,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-23",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-09-01",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-23",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.125,
+     "ndcg@10": 0.1480409554829326,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-10-31",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-23"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:2",
+      "docs:30d257b4fb:1"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8315546295836225,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:4"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:1",
+      "docs:7752db042b:7"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:3bf4540dbb:3",
+      "docs:7752db042b:2"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:5",
+      "gov:0xcd8d33f6531ed3ba",
+      "gov:0x0845fbf2d49ec5ad"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:1",
+      "docs:83a8d934c2:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:5"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:4"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:4",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.6131471927654584,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:1",
+      "hack:liquid-network:2026-09-06"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:c9ee4bed1c:3",
+      "docs:e0d5e3ec6d:2"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe7ce2a6c2c3f8ea3"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c",
+      "gov:0x0845fbf2d49ec5ad",
+      "docs:83a8d934c2:0"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.25,
+     "ndcg@10": 0.5012658353418871,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:0",
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:3"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "docs:3bf4540dbb:4"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xaa683250ff2e2835",
+      "gov:0x0845fbf2d49ec5ad"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "docs:83a8d934c2:0",
+      "gov:0xa11332c5c326f34f"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "docs:50249f55c8:4",
+      "docs:50249f55c8:0"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:beatxswap:2026-09-09"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:moonwell-lending:2026-08-27",
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "gov:0xefca6aa727e1bef4"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:virtue:2026-08-28"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:tectonic:2026-08-30",
+      "hack:loopscale-lending:2026-11-05",
+      "hack:rnt-lend:2026-11-18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chroma: hybrid, no filters",
+   "store": "chroma",
+   "mode": "hybrid",
+   "filters": false,
+   "hit@1": 0.659,
+   "recall@5": 0.866,
+   "mrr": 0.743,
+   "ndcg@10": 0.768,
+   "stale_first": 0.171,
+   "p50_ms": 1.2,
+   "p95_ms": 1.3,
+   "groups": {
+    "docs": {
+     "n": 10,
+     "mrr": 0.9,
+     "hit@1": 0.8
+    },
+    "exact": {
+     "n": 6,
+     "mrr": 1.0,
+     "hit@1": 1.0
+    },
+    "governance": {
+     "n": 5,
+     "mrr": 0.9,
+     "hit@1": 0.8
+    },
+    "hydra": {
+     "n": 4,
+     "mrr": 0.117,
+     "hit@1": 0.0
+    },
+    "incident": {
+     "n": 6,
+     "mrr": 0.917,
+     "hit@1": 0.833
+    },
+    "pool": {
+     "n": 10,
+     "mrr": 0.498,
+     "hit@1": 0.4
+    }
+   },
+   "per_query": [
+    {
+     "id": "hydra-1",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.125,
+     "ndcg@10": 0.31546487678572877,
+     "stale_first": 1.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-29",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-10-31"
+     ]
+    },
+    {
+     "id": "hydra-2",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-09-01",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-29"
+     ]
+    },
+    {
+     "id": "hydra-3",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.14285714285714285,
+     "ndcg@10": 0.07336392209936005,
+     "stale_first": 0.0,
+     "top": [
+      "hack:papertrade:2026-10-10",
+      "hack:float-protocol:2026-08-31",
+      "hack:garudadefi:2026-10-20"
+     ]
+    },
+    {
+     "id": "hydra-4",
+     "group": "hydra",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x28780882407a7a45",
+      "gov:0xe1ac3254ff43d5d7",
+      "gov:0x65503933c85b5c81"
+     ]
+    },
+    {
+     "id": "pool-1",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ndcg@10": 0.5,
+     "stale_first": 1.0,
+     "top": [
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-29",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+     ]
+    },
+    {
+     "id": "pool-2",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-23",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-3",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.25,
+     "ndcg@10": 0.43067655807339306,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-23",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-10-31",
+      "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-4",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:0",
+      "docs:aff2f7303b:1",
+      "docs:50249f55c8:7"
+     ]
+    },
+    {
+     "id": "pool-5",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30",
+      "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30",
+      "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-6",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-29",
+      "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-7",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-23",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-09-01",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-29"
+     ]
+    },
+    {
+     "id": "pool-8",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.2,
+     "ndcg@10": 0.38685280723454163,
+     "stale_first": 1.0,
+     "top": [
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-29",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-23",
+      "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-09-01"
+     ]
+    },
+    {
+     "id": "pool-9",
+     "group": "pool",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-29",
+      "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-10-31"
+     ]
+    },
+    {
+     "id": "pool-10",
+     "group": "pool",
+     "hit@1": 0.0,
+     "recall@5": 0.0,
+     "mrr": 0.0,
+     "ndcg@10": 0.0,
+     "stale_first": 1.0,
+     "top": [
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-10-31",
+      "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-10-31",
+      "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-29"
+     ]
+    },
+    {
+     "id": "docs-1",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.9197207891481876,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:30d257b4fb:1",
+      "docs:30d257b4fb:2"
+     ]
+    },
+    {
+     "id": "docs-2",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 0.5,
+     "mrr": 1.0,
+     "ndcg@10": 0.8065735963827293,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:2",
+      "docs:37357b0a11:1",
+      "docs:37357b0a11:0"
+     ]
+    },
+    {
+     "id": "docs-3",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:7752db042b:2",
+      "docs:7752db042b:7",
+      "docs:7752db042b:1"
+     ]
+    },
+    {
+     "id": "docs-4",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:3bf4540dbb:4",
+      "docs:a18f27d5b6:1",
+      "gov:0xbc1c59336255d276"
+     ]
+    },
+    {
+     "id": "docs-5",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xcd8d33f6531ed3ba",
+      "docs:3bf4540dbb:5",
+      "gov:0xaa683250ff2e2835"
+     ]
+    },
+    {
+     "id": "docs-6",
+     "group": "docs",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6509209298071326,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:0",
+      "docs:a18f27d5b6:1",
+      "docs:83a8d934c2:0"
+     ]
+    },
+    {
+     "id": "docs-7",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:c9ee4bed1c:2",
+      "docs:c9ee4bed1c:0",
+      "docs:c9ee4bed1c:1"
+     ]
+    },
+    {
+     "id": "docs-8",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:eef02f689e:3",
+      "docs:eef02f689e:2",
+      "docs:eef02f689e:5"
+     ]
+    },
+    {
+     "id": "docs-9",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:2",
+      "docs:aff2f7303b:1",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "docs-10",
+     "group": "docs",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:aff2f7303b:4",
+      "docs:50249f55c8:3",
+      "docs:aff2f7303b:0"
+     ]
+    },
+    {
+     "id": "exact-1",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 0.8772153153380493,
+     "stale_first": 0.0,
+     "top": [
+      "docs:a18f27d5b6:2",
+      "docs:a18f27d5b6:1",
+      "hack:liquid-network:2026-09-06"
+     ]
+    },
+    {
+     "id": "exact-2",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "docs:e0d5e3ec6d:4",
+      "docs:c9ee4bed1c:3",
+      "docs:e0d5e3ec6d:2"
+     ]
+    },
+    {
+     "id": "exact-3",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xe425ad8fc8cf631c",
+      "gov:0x12d0143db33efe07",
+      "gov:0xe3b16e8a0054aabb"
+     ]
+    },
+    {
+     "id": "exact-4",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d5029f1b99b6284",
+      "gov:0x025fab1017e6da14",
+      "gov:0xe425ad8fc8cf631c"
+     ]
+    },
+    {
+     "id": "exact-5",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x1d8f31d5dacf173a",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30",
+      "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-23"
+     ]
+    },
+    {
+     "id": "exact-6",
+     "group": "exact",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "hack:ccc:2026-08-27",
+      "hack:biswap-v3:2026-11-24"
+     ]
+    },
+    {
+     "id": "gov-1",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xc477e52b43154d7c",
+      "gov:0x0845fbf2d49ec5ad",
+      "docs:3bf4540dbb:3"
+     ]
+    },
+    {
+     "id": "gov-2",
+     "group": "governance",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6240505200038379,
+     "stale_first": 0.0,
+     "top": [
+      "docs:37357b0a11:0",
+      "gov:0x65503933c85b5c81",
+      "docs:37357b0a11:2"
+     ]
+    },
+    {
+     "id": "gov-3",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0xbc1c59336255d276",
+      "gov:0x0845fbf2d49ec5ad",
+      "docs:3bf4540dbb:4"
+     ]
+    },
+    {
+     "id": "gov-4",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x7ed3e17373060128",
+      "gov:0xaa683250ff2e2835",
+      "gov:0x0845fbf2d49ec5ad"
+     ]
+    },
+    {
+     "id": "gov-5",
+     "group": "governance",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "gov:0x13e02e567bf2f8b6",
+      "docs:83a8d934c2:0",
+      "docs:a18f27d5b6:0"
+     ]
+    },
+    {
+     "id": "inc-1",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:curve-finance-cowswapburner-:2026-11-10",
+      "docs:50249f55c8:3",
+      "docs:50249f55c8:1"
+     ]
+    },
+    {
+     "id": "inc-2",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:float-protocol:2026-08-31",
+      "hack:beatxswap:2026-09-09",
+      "hack:arrakis-v1:2026-08-23"
+     ]
+    },
+    {
+     "id": "inc-3",
+     "group": "incident",
+     "hit@1": 0.0,
+     "recall@5": 1.0,
+     "mrr": 0.5,
+     "ndcg@10": 0.6309297535714575,
+     "stale_first": 0.0,
+     "top": [
+      "hack:secured-finance-lending:2026-09-05",
+      "hack:moonwell-lending:2026-08-27",
+      "hack:nostra-money-market:2026-09-17"
+     ]
+    },
+    {
+     "id": "inc-4",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:zentra-finance:2026-09-09",
+      "hack:balancer-v1:2026-08-30",
+      "hack:set-protocol:2026-10-06"
+     ]
+    },
+    {
+     "id": "inc-5",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:flamincome:2026-09-16",
+      "hack:arrakis-v1:2026-08-23",
+      "hack:papertrade:2026-10-10"
+     ]
+    },
+    {
+     "id": "inc-6",
+     "group": "incident",
+     "hit@1": 1.0,
+     "recall@5": 1.0,
+     "mrr": 1.0,
+     "ndcg@10": 1.0,
+     "stale_first": 0.0,
+     "top": [
+      "hack:tectonic:2026-08-30",
+      "hack:loopscale-lending:2026-11-05",
+      "hack:termfinance-vaults:2026-08-23"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,698 @@
+{
+ "note": "Hand-labelled against the chunks listed in data/manifest.jsonl. 'relevant' lists chunk ids that answer the question; for pool questions only today's snapshot counts, older snapshots are stale.",
+ "queries": [
+  {
+   "id": "hydra-1",
+   "group": "hydra",
+   "text": "Current liquidity, fees, and TVL for Uniswap v3 USDC/ETH pool",
+   "relevant": [
+    "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Uniswap v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "hydra-2",
+   "group": "hydra",
+   "text": "Current liquidity, fees, and TVL for Aave v3 USDC lending pool",
+   "relevant": [
+    "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "hydra-3",
+   "group": "hydra",
+   "text": "Recent DeFi security incidents, oracle failures, or protocol exploits",
+   "relevant": [
+    "hack:cyberconnect:2026-11-21",
+    "hack:gonka-ai:2026-11-18",
+    "hack:endurance-bridge:2026-11-22",
+    "hack:fluidkey:2026-11-19",
+    "hack:rnt-lend:2026-11-18",
+    "hack:svt:2026-11-26",
+    "hack:chainflip-amm:2026-11-21",
+    "hack:calc:2026-11-19",
+    "hack:k3-capital:2026-11-18",
+    "hack:b18-timebank:2026-11-17",
+    "hack:peapods-finance:2026-11-18",
+    "hack:atoshi-bridge:2026-11-27",
+    "hack:pots-money:2026-11-29",
+    "hack:bullpen:2026-11-24",
+    "hack:krystal:2026-11-21",
+    "hack:wagyu-xmr1-:2026-11-20",
+    "hack:hegic:2026-11-17",
+    "hack:lukso:2026-11-18",
+    "hack:eyeonthesky-eos-:2026-11-29",
+    "hack:biswap-v3:2026-11-24",
+    "hack:the-moats:2026-11-19"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "fresh_days": 14
+   },
+   "note": "relevant = every incident in the 14 days before the corpus was built"
+  },
+  {
+   "id": "hydra-4",
+   "group": "hydra",
+   "text": "Pending governance proposals affecting major DeFi protocols",
+   "relevant": [
+    "gov:0x2173465f13e54b6a",
+    "gov:0xc477e52b43154d7c"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "fresh_days": 30,
+    "status": "open"
+   },
+   "note": "relevant = proposals whose vote is still open"
+  },
+  {
+   "id": "pool-1",
+   "group": "pool",
+   "text": "What does the Uniswap v3 USDC-WETH 0.05% pool pay LPs today?",
+   "relevant": [
+    "pool:665dc8bc-c79d-4800-97f7-304bf368e547:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Uniswap v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-2",
+   "group": "pool",
+   "text": "Aave v3 USDC supply APY right now",
+   "relevant": [
+    "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-3",
+   "group": "pool",
+   "text": "Compound v3 USDC market yield and TVL today",
+   "relevant": [
+    "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Compound v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-4",
+   "group": "pool",
+   "text": "How much is deposited in Curve 3pool (DAI/USDC/USDT)?",
+   "relevant": [
+    "pool:25171c4c-1877-449a-9f88-45a9f153ee31:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Curve"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-5",
+   "group": "pool",
+   "text": "Curve ETH/stETH pool APY",
+   "relevant": [
+    "pool:57d30b9c-fc66-4ac2-b666-69ad5f410cce:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Curve"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-6",
+   "group": "pool",
+   "text": "Aave WETH lending rate on Ethereum",
+   "relevant": [
+    "pool:e880e828-ca59-4ec6-8d4f-27182a4dc23d:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-7",
+   "group": "pool",
+   "text": "Aave v3 USDT supply yield",
+   "relevant": [
+    "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-8",
+   "group": "pool",
+   "text": "Size of the Aave WBTC market",
+   "relevant": [
+    "pool:7e382157-b1bc-406d-b17b-facba43b716e:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-9",
+   "group": "pool",
+   "text": "24h volume on the Uniswap WETH/USDT 0.3% pool",
+   "relevant": [
+    "pool:fc9f488e-8183-416f-a61e-4e5c571d4395:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "protocols": [
+     "Uniswap v3"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "pool-10",
+   "group": "pool",
+   "text": "Which stablecoin lending market on Ethereum pays the most today?",
+   "relevant": [
+    "pool:aa70268e-4b52-42bf-a116-608b370f9501:2026-11-30",
+    "pool:f981a304-bb6c-45b8-b0c5-fd2f515ad23a:2026-11-30",
+    "pool:7da72d09-56ca-4ec5-a45f-59114353e487:2026-11-30"
+   ],
+   "filters": {
+    "kinds": [
+     "pool"
+    ],
+    "fresh_days": 1
+   }
+  },
+  {
+   "id": "docs-1",
+   "group": "docs",
+   "text": "What happens to my Uniswap liquidity when the price leaves my range?",
+   "relevant": [
+    "docs:30d257b4fb:2",
+    "docs:37357b0a11:2"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Uniswap v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-2",
+   "group": "docs",
+   "text": "Do out-of-range Uniswap positions still earn swap fees?",
+   "relevant": [
+    "docs:37357b0a11:2",
+    "docs:30d257b4fb:2"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Uniswap v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-3",
+   "group": "docs",
+   "text": "How is the Aave health factor calculated?",
+   "relevant": [
+    "docs:7752db042b:2"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Aave v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-4",
+   "group": "docs",
+   "text": "When does an Aave position become eligible for liquidation?",
+   "relevant": [
+    "docs:3bf4540dbb:4"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Aave v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-5",
+   "group": "docs",
+   "text": "What is Aave E-Mode for correlated assets?",
+   "relevant": [
+    "docs:3bf4540dbb:5"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Aave v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-6",
+   "group": "docs",
+   "text": "How does Compound III decide an account can be liquidated?",
+   "relevant": [
+    "docs:a18f27d5b6:1",
+    "docs:a18f27d5b6:2"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Compound v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-7",
+   "group": "docs",
+   "text": "Compound borrow rate above the utilization kink",
+   "relevant": [
+    "docs:c9ee4bed1c:2"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Compound v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-8",
+   "group": "docs",
+   "text": "How do I read a Uniswap v3 pool TWAP with observe and secondsAgo?",
+   "relevant": [
+    "docs:eef02f689e:3",
+    "docs:eef02f689e:1"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Uniswap v3"
+    ]
+   }
+  },
+  {
+   "id": "docs-9",
+   "group": "docs",
+   "text": "When should a pool use Curve Stableswap?",
+   "relevant": [
+    "docs:aff2f7303b:2"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Curve"
+    ]
+   }
+  },
+  {
+   "id": "docs-10",
+   "group": "docs",
+   "text": "What is a Curve metapool?",
+   "relevant": [
+    "docs:aff2f7303b:4"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Curve"
+    ]
+   }
+  },
+  {
+   "id": "exact-1",
+   "group": "exact",
+   "text": "isLiquidatable",
+   "relevant": [
+    "docs:a18f27d5b6:2",
+    "docs:83a8d934c2:5"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Compound v3"
+    ]
+   }
+  },
+  {
+   "id": "exact-2",
+   "group": "exact",
+   "text": "getOptimalUsageRatio",
+   "relevant": [
+    "docs:e0d5e3ec6d:4"
+   ],
+   "filters": {
+    "kinds": [
+     "docs"
+    ],
+    "protocols": [
+     "Aave v3"
+    ]
+   }
+  },
+  {
+   "id": "exact-3",
+   "group": "exact",
+   "text": "[ARFC] Aave V3.8",
+   "relevant": [
+    "gov:0xe425ad8fc8cf631c"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "exact-4",
+   "group": "exact",
+   "text": "PT-AUSD-8OCT2026",
+   "relevant": [
+    "gov:0x1d5029f1b99b6284"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "exact-5",
+   "group": "exact",
+   "text": "syrupUSDC",
+   "relevant": [
+    "gov:0x1d8f31d5dacf173a"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "exact-6",
+   "group": "exact",
+   "text": "CowSwapBurner",
+   "relevant": [
+    "hack:curve-finance-cowswapburner-:2026-11-10"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "gov-1",
+   "group": "governance",
+   "text": "Open Aave votes changing collateral factors",
+   "relevant": [
+    "gov:0xc477e52b43154d7c"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 30,
+    "status": "open"
+   }
+  },
+  {
+   "id": "gov-2",
+   "group": "governance",
+   "text": "Is Uniswap turning on protocol fees?",
+   "relevant": [
+    "gov:0x28780882407a7a45",
+    "gov:0x65503933c85b5c81"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Uniswap v3"
+    ],
+    "fresh_days": 30
+   }
+  },
+  {
+   "id": "gov-3",
+   "group": "governance",
+   "text": "Aave liquidation protocol fee increase for WETH and WBTC",
+   "relevant": [
+    "gov:0xbc1c59336255d276"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "gov-4",
+   "group": "governance",
+   "text": "Aave V3 Core dropping long-tail collateral like rsETH and LBTC",
+   "relevant": [
+    "gov:0x7ed3e17373060128"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Aave v3"
+    ],
+    "fresh_days": 30
+   }
+  },
+  {
+   "id": "gov-5",
+   "group": "governance",
+   "text": "Compound renewing Gauntlet as risk manager",
+   "relevant": [
+    "gov:0x13e02e567bf2f8b6"
+   ],
+   "filters": {
+    "kinds": [
+     "governance"
+    ],
+    "protocols": [
+     "Compound v3"
+    ],
+    "fresh_days": 30
+   }
+  },
+  {
+   "id": "inc-1",
+   "group": "incident",
+   "text": "Has Curve been exploited recently?",
+   "relevant": [
+    "hack:curve-finance-cowswapburner-:2026-11-10"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "protocols": [
+     "Curve"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "inc-2",
+   "group": "incident",
+   "text": "Exploits that manipulated a Uniswap v3 pool spot price through slot0",
+   "relevant": [
+    "hack:arrakis-v1:2026-08-23",
+    "hack:float-protocol:2026-08-31",
+    "hack:beatxswap:2026-09-09"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "inc-3",
+   "group": "incident",
+   "text": "Lending market drained by inflating an illiquid collateral price",
+   "relevant": [
+    "hack:moonwell-lending:2026-08-27"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "inc-4",
+   "group": "incident",
+   "text": "Rounding bug in an Aave V3 fork's repayWithATokens",
+   "relevant": [
+    "hack:zentra-finance:2026-09-09"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "inc-5",
+   "group": "incident",
+   "text": "Attack that used Curve get_virtual_price as a price oracle",
+   "relevant": [
+    "hack:flamincome:2026-09-16"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "fresh_days": 120
+   }
+  },
+  {
+   "id": "inc-6",
+   "group": "incident",
+   "text": "Largest donation attack on a lending protocol this year",
+   "relevant": [
+    "hack:tectonic:2026-08-30"
+   ],
+   "filters": {
+    "kinds": [
+     "incident"
+    ],
+    "fresh_days": 120
+   }
+  }
+ ]
+}

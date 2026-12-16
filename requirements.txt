@@ -1,0 +1,11 @@
+# Floors are the versions the 30 Nov - 1 Dec 2026 run used.
+httpx>=0.28.1          # weaviate-client 4.25 caps httpx below 0.29
+numpy>=2.5.5
+tenacity>=9.2.1
+rank-bm25>=0.2.2       # Chroma's open-source client has no BM25; hybrid runs it in-process
+chromadb>=1.5.9
+weaviate-client>=4.25.1
+pinecone>=10.3.0       # only for the Pinecone configs
+psycopg[binary]>=3.3.9 # only for the pgvector configs
+pgvector>=0.5.1        # only for the pgvector configs
+pytest>=8
